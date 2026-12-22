@@ -8,6 +8,7 @@
 :root{--bg:#f5f5fa;--card:#fff;--text:#14141f;--mute:#6b6b80;--line:#e3e3ee;--acc:#6c5ce7;--acc2:#ff6b9d;--ok:#12b76a;--bad:#f04438;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0e16;--card:#181824;--text:#f1f1f8;--mute:#8d8da6;--line:#2a2a3c;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0e0e16;--card:#181824;--text:#f1f1f8;--mute:#8d8da6;--line:#2a2a3c;color-scheme:dark}
+:root[data-theme="royal-green"]{--bg:#071a14;--card:#10291f;--text:#edf5ee;--mute:#a4b8aa;--line:#294638;--acc:#287b55;--acc2:#c5a45c;--ok:#49c987;--bad:#f07167;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
@@ -23,7 +24,7 @@ header{text-align:center;padding:8px 0;position:relative}
 .shead h2{margin:6px 0;font-size:24px}
 .sec{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:14px}
 .sec h3{margin:0 0 10px;font-size:16px}
-.seg{display:flex;gap:8px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .seg button{flex:1;border:2px solid var(--line);background:var(--bg);color:var(--text);padding:12px 6px;border-radius:14px;font-family:inherit;font-size:14.5px;cursor:pointer}
 .seg button.on{border-color:transparent;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-weight:700}
 .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
@@ -200,7 +201,7 @@ header h1{cursor:pointer}
 <div id="landing"><div class="hint">اختر ما تريد لعبه 🎮</div><div class="lgrid"><button class="lcard" data-go="top" style="background:linear-gradient(135deg,#6c5ce7,#ff6b9d)"><span class="le">🏆</span><b>توب 10</b><small>خمّن عناصر القوائم المرتبة</small></button><button class="lcard" data-go="q" style="background:linear-gradient(135deg,#d63031,#2d3436)"><span class="le">❓</span><b>أسئلة</b><small>اختبر معلوماتك عن الألعاب</small></button><button class="lcard" data-go="rank" style="background:linear-gradient(135deg,#00b894,#0984e3)"><span class="le">🔀</span><b>رتّبها</b><small>رتّب العناصر بالسحب والإفلات</small></button><button class="lcard" data-go="where" style="background:linear-gradient(135deg,#0984e3,#00b894)"><span class="le">📍</span><b>وين المكان؟</b><small>اعرف المكان من صورة اللعبة</small></button><button class="lcard" data-go="versus" style="background:linear-gradient(135deg,#e17055,#6c5ce7)"><span class="le">⚔️</span><b>هذا أو هذا؟</b><small>اختر بين شخصيتين أو لعبتين</small></button></div></div>
 <div id="home" style="display:none"><div class="tabs" id="tabs"><button class="tab on" data-t="top">🏆 توب 10</button><button class="tab" data-t="q">❓ أسئلة</button><button class="tab" data-t="rank">🔀 رتّبها</button></div><div id="htop"><div class="hint">اختر التحدي اللي تبيه 👇</div><div class="lv" id="lv"></div><div class="grid" id="grid"></div></div><div id="qhome" style="display:none"><div class="qhome-head"><button class="back" id="qgroupback" style="display:none">→ رجوع</button><div class="hint" id="qhint">اختر موضوع الأسئلة 👇</div></div><div class="grid" id="qgrid"></div></div><div id="rhome" style="display:none"><div class="hint">تحدي التخمين: رتّب العناصر صح 🔀</div><div class="sizebar" id="rsize"></div><div class="grid" id="rgrid"></div></div></div>
 <div id="settings"><div class="sbox"><div class="shead"><h2>⚙️ الإعدادات</h2><button class="back" id="sclose">✕ إغلاق</button></div>
-<div class="sec"><h3>🎨 المظهر</h3><div class="seg" id="segTheme"><button data-th="dark">⚫ أسود</button><button data-th="light">⚪ أبيض</button><button data-th="auto">🎨 الأصلي</button></div></div>
+<div class="sec"><h3>🎨 المظهر</h3><div class="seg" id="segTheme"><button data-th="dark">⚫ أسود</button><button data-th="light">⚪ أبيض</button><button data-th="auto">🎨 الأصلي</button><button data-th="royal-green">💚 أخضر ملكي</button></div></div>
 <div class="sec"><h3>🔊 الصوت</h3><div class="row"><span>كتم الأغاني نهائياً</span><button class="sw" id="swMusic" data-sw="music" aria-label="كتم الأغاني"></button></div><div class="row"><span>كتم المؤثرات الصوتية</span><button class="sw" id="swSfx" data-sw="sfx" aria-label="كتم المؤثرات"></button></div></div>
 <div class="sec"><h3>🏠 أغنية القائمة الرئيسية</h3><div class="shint">اختر أي أغنية لتصير أغنية القائمة الرئيسية والتحديات العادية. اضغط ▶ لتجربتها.</div><div id="songList"></div><div class="snote" id="sNote"></div></div>
 
@@ -1252,8 +1253,8 @@ var SONGS=[
 function hardSongId(){return hardTrack}
 function pickHard(id){if(HARD_SONGS.some(function(s){return s.id===id})){hardTrack=id;try{localStorage.setItem('t10hard',id)}catch(e){}if(hardActive&&!pvId)bgmPlay();buildSet()}}
 var themeV='auto',pvId=null;
-function applyTheme(v){var r=document.documentElement;if(v==='dark'||v==='light')r.setAttribute('data-theme',v);else r.removeAttribute('data-theme');themeV=v}
-try{var _th=localStorage.getItem('t10theme');if(_th==='dark'||_th==='light')applyTheme(_th)}catch(e){}
+function applyTheme(v){var r=document.documentElement;if(v==='dark'||v==='light'||v==='royal-green')r.setAttribute('data-theme',v);else r.removeAttribute('data-theme');themeV=v}
+try{var _th=localStorage.getItem('t10theme');if(_th==='dark'||_th==='light'||_th==='royal-green')applyTheme(_th)}catch(e){}
 try{var _ms=localStorage.getItem('t10main');if(_ms&&SONGS.some(function(s){return s.id===_ms}))TRK.def=[_ms]}catch(e){}
 function mainId(){return TRK.def[0]}
 function allPause(){ids2().forEach(function(id){var a=$(id);if(a)a.pause()})}
