@@ -859,7 +859,7 @@ function sndUI(){$('snd').textContent=snd?'🔊':'🔇'}
 $('snd').addEventListener('click',function(){setSfx(!snd)});
 var bgmOn=true;
 try{bgmOn=localStorage.getItem('t10bgm')!=='0'}catch(e){}
-var BV=0.22;
+var BV=1;
 var curTrack='def';
 var MUSIC_IDS=['bgm','bgm2','bgm3','bgm4','bgm5','bgm6','hardBgm','adventureBgm','neighborBgm','playtimeBgm','fnafBgm','farCryBgm'];
 var TRK={main:['bgm'],re:['bgm2','bgm6'],rd:['bgm3'],mc:['bgm4'],def:['bgm5'],uc:['playtimeBgm'],fc:['farCryBgm'],fnaf:['fnafBgm'],hn:['neighborBgm'],pp:['adventureBgm'],mix:['bgm5']};
