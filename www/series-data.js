@@ -18,7 +18,7 @@ var NEW_SERIES=[
    ['أي لعبة تجمع قصة Uncharted 4 وThe Lost Legacy؟','Legacy of Thieves Collection','Uncharted 2','Uncharted: Drake’s Fortune','Uncharted 3']
   ],
   rank:['فصول Uncharted 4',['The Lure','Infernal Place','The Malaysia Job','A Normal Life','Hector Alcazar','Once a Thief','Lights Out','The Grave of Henry Avery','Those Who Prove Worthy','The Twelve Towers']]},
- {key:'fc',name:'Far Cry',icon:'🔥',color:'#a33221,#e37c32',track:null,
+ {key:'fc',name:'Far Cry',icon:'🔥',color:'#a33221,#e37c32',track:'farCryBgm',
   top:[
    ['شخصيات Far Cry',['Vaas Montenegro','Jason Brody','Citra Talugmai','Pagan Min','Ajay Ghale','Joseph Seed','Faith Seed','Antón Castillo','Diego Castillo','Dani Rojas']],
    ['أجزاء Far Cry',['Far Cry','Far Cry 2','Far Cry 3','Far Cry 3 Blood Dragon','Far Cry 4','Far Cry Primal','Far Cry 5','Far Cry New Dawn','Far Cry 6','Far Cry Instincts']]
@@ -36,7 +36,7 @@ var NEW_SERIES=[
    ['من ناشر سلسلة Far Cry؟','Ubisoft','Capcom','Nintendo','Sony']
   ],
   rank:['أجزاء Far Cry حسب الإصدار',[['Far Cry',2004],['Far Cry Instincts',2005],['Far Cry 2',2008],['Far Cry 3',2012],['Blood Dragon',2013],['Far Cry 4',2014],['Far Cry Primal',2016],['Far Cry 5',2018],['New Dawn',2019],['Far Cry 6',2021]]]},
- {key:'fnaf',name:'FNaF',icon:'🐻',color:'#493276,#9a5fb4',track:null,
+ {key:'fnaf',name:'FNaF',icon:'🐻',color:'#493276,#9a5fb4',track:'fnafBgm',
   top:[
    ['الأنيماترونيكس في FNaF',['Freddy Fazbear','Bonnie','Chica','Foxy','Golden Freddy','Toy Freddy','Toy Bonnie','Toy Chica','Mangle','Puppet']],
    ['ألعاب FNaF',['Five Nights at Freddy’s','Five Nights at Freddy’s 2','Five Nights at Freddy’s 3','Five Nights at Freddy’s 4','Sister Location','Freddy Fazbear’s Pizzeria Simulator','Ultimate Custom Night','Help Wanted','Security Breach','Help Wanted 2']]

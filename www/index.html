@@ -205,6 +205,8 @@ header h1{cursor:pointer}
 <body>
 <div class="wrap">
 <header><button class="snd" id="snd" aria-label="المؤثرات">🔊</button><button class="snd mus" id="mus" aria-label="الموسيقى">🎵</button><button class="snd set" id="setbtn" aria-label="الإعدادات">⚙️</button><button class="snd trophy-btn" id="trophyBtn" aria-label="الإنجازات">🏆</button><audio id="bgm" loop preload="auto" src="./audio/gta.mp3"></audio><span class="badge">TOP 10</span><h1>خمّن القائمة</h1></header>
+<audio id="fnafBgm" preload="metadata" src="./audio/fnaf.m4a"></audio>
+<audio id="farCryBgm" preload="metadata" src="./audio/far-cry.m4a"></audio>
 <audio id="adventureBgm" preload="metadata" src="./audio/adventure.m4a"></audio>
 <audio id="neighborBgm" preload="metadata" src="./audio/neighbor.m4a"></audio>
 <audio id="playtimeBgm" preload="metadata" src="./audio/playtime.m4a"></audio><audio id="trophyRegular" preload="auto" src="./audio/trophy-regular.m4a"></audio><audio id="trophyPlatinum" preload="auto" src="./audio/trophy-platinum.m4a"></audio>
@@ -859,8 +861,8 @@ var bgmOn=true;
 try{bgmOn=localStorage.getItem('t10bgm')!=='0'}catch(e){}
 var BV=0.22;
 var curTrack='def';
-var MUSIC_IDS=['bgm','bgm2','bgm3','bgm4','bgm5','bgm6','hardBgm','adventureBgm','neighborBgm','playtimeBgm'];
-var TRK={main:['bgm'],re:['bgm2','bgm6'],rd:['bgm3'],mc:['bgm4'],def:['bgm5'],uc:['playtimeBgm'],fc:[],fnaf:[],hn:['neighborBgm'],pp:['adventureBgm'],mix:['bgm5']};
+var MUSIC_IDS=['bgm','bgm2','bgm3','bgm4','bgm5','bgm6','hardBgm','adventureBgm','neighborBgm','playtimeBgm','fnafBgm','farCryBgm'];
+var TRK={main:['bgm'],re:['bgm2','bgm6'],rd:['bgm3'],mc:['bgm4'],def:['bgm5'],uc:['playtimeBgm'],fc:['farCryBgm'],fnaf:['fnafBgm'],hn:['neighborBgm'],pp:['adventureBgm'],mix:['bgm5']};
 var plIdx={};
 function bgmEl(){var l=TRK[curTrack];return l&&l.length?$(l[(plIdx[curTrack]||0)%l.length]):null}
 var hardActive=false;var hardTrack='hardBgm';try{var _ht=localStorage.getItem('t10hard');if(_ht&&(MUSIC_IDS.indexOf(_ht)>=0))hardTrack=_ht}catch(e){}
@@ -1389,7 +1391,9 @@ var SONGS=[
 {id:'hardBgm',n:'Justice - VCIA Takedown',tag:'أغنية الأسئلة الصعبة'},
 {id:'adventureBgm',n:'Poppy Playtime',tag:'أغنية Poppy Playtime'},
 {id:'neighborBgm',n:'Hello Neighbor',tag:'أغنية Hello Neighbor'},
-{id:'playtimeBgm',n:'Uncharted',tag:'أغنية Uncharted'}
+{id:'playtimeBgm',n:'Uncharted',tag:'أغنية Uncharted'},
+{id:'fnafBgm',n:'FNaF',tag:'أغنية FNaF'},
+{id:'farCryBgm',n:'Far Cry',tag:'أغنية Far Cry'}
 ];
 function hardSongId(){return hardTrack}
 function pickHard(id){if(HARD_SONGS.some(function(s){return s.id===id})){hardTrack=id;try{localStorage.setItem('t10hard',id)}catch(e){}if(hardActive&&!pvId)bgmPlay();buildSet()}}
