@@ -860,9 +860,9 @@ try{bgmOn=localStorage.getItem('t10bgm')!=='0'}catch(e){}
 var BV=0.22;
 var curTrack='def';
 var MUSIC_IDS=['bgm','bgm2','bgm3','bgm4','bgm5','bgm6','hardBgm','adventureBgm','neighborBgm','playtimeBgm'];
-var TRK={main:['bgm'],re:['bgm2','bgm6'],rd:['bgm3'],mc:['bgm4'],def:['bgm5'],uc:['adventureBgm'],fc:['adventureBgm'],fnaf:['neighborBgm'],hn:['neighborBgm'],pp:['playtimeBgm'],mix:['adventureBgm']};
+var TRK={main:['bgm'],re:['bgm2','bgm6'],rd:['bgm3'],mc:['bgm4'],def:['bgm5'],uc:['playtimeBgm'],fc:[],fnaf:[],hn:['neighborBgm'],pp:['adventureBgm'],mix:['bgm5']};
 var plIdx={};
-function bgmEl(){var l=TRK[curTrack];return l?$(l[(plIdx[curTrack]||0)%l.length]):null}
+function bgmEl(){var l=TRK[curTrack];return l&&l.length?$(l[(plIdx[curTrack]||0)%l.length]):null}
 var hardActive=false;var hardTrack='hardBgm';try{var _ht=localStorage.getItem('t10hard');if(_ht&&(MUSIC_IDS.indexOf(_ht)>=0))hardTrack=_ht}catch(e){}
 function bgmPlay(){var a=hardActive?$(hardTrack):bgmEl();MUSIC_IDS.forEach(function(id){var m=$(id);if(m&&m!==a){m.pause();m.currentTime=0}});if(!a)return;a.volume=musicVolume();if(bgmOn){var p=a.play();if(p&&p.catch)p.catch(function(){})}else a.pause()}
 function setTrack(t){if(t===curTrack)return;curTrack=t;bgmPlay()}
@@ -1387,9 +1387,9 @@ var SONGS=[
 {id:'bgm3',n:'Red Dead (RDR)',tag:'أغنية أسئلة وتوب 10 Red Dead'},
 {id:'bgm4',n:'Minecraft',tag:'أغنية أسئلة وتوب 10 Minecraft'},
 {id:'hardBgm',n:'Justice - VCIA Takedown',tag:'أغنية الأسئلة الصعبة'},
-{id:'adventureBgm',n:'مغامرات',tag:'Uncharted · Far Cry'},
-{id:'neighborBgm',n:'الجوار والليالي',tag:'FNaF · Hello Neighbor'},
-{id:'playtimeBgm',n:'وقت اللعب',tag:'Poppy Playtime'}
+{id:'adventureBgm',n:'Poppy Playtime',tag:'أغنية Poppy Playtime'},
+{id:'neighborBgm',n:'Hello Neighbor',tag:'أغنية Hello Neighbor'},
+{id:'playtimeBgm',n:'Uncharted',tag:'أغنية Uncharted'}
 ];
 function hardSongId(){return hardTrack}
 function pickHard(id){if(HARD_SONGS.some(function(s){return s.id===id})){hardTrack=id;try{localStorage.setItem('t10hard',id)}catch(e){}if(hardActive&&!pvId)bgmPlay();buildSet()}}

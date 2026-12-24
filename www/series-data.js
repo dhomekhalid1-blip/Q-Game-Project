@@ -1,6 +1,6 @@
 // Each series adds two Top 10 lists, one quiz and one ordering challenge.
 var NEW_SERIES=[
- {key:'uc',name:'Uncharted',icon:'🧭',color:'#80552f,#d7a74f',track:'adventureBgm',
+ {key:'uc',name:'Uncharted',icon:'🧭',color:'#80552f,#d7a74f',track:'playtimeBgm',
   top:[
    ['شخصيات Uncharted',['Nathan Drake','Elena Fisher','Victor Sullivan','Chloe Frazer','Sam Drake','Nadine Ross','Rafe Adler','Harry Flynn','Zoran Lazarević','Gabriel Roman']],
    ['مواقع Uncharted',['Shambhala','Libertalia','Ubar','Madagascar','Nepal','Borneo','Tibet','Yemen','Panama','Scotland']]
@@ -18,7 +18,7 @@ var NEW_SERIES=[
    ['أي لعبة تجمع قصة Uncharted 4 وThe Lost Legacy؟','Legacy of Thieves Collection','Uncharted 2','Uncharted: Drake’s Fortune','Uncharted 3']
   ],
   rank:['فصول Uncharted 4',['The Lure','Infernal Place','The Malaysia Job','A Normal Life','Hector Alcazar','Once a Thief','Lights Out','The Grave of Henry Avery','Those Who Prove Worthy','The Twelve Towers']]},
- {key:'fc',name:'Far Cry',icon:'🔥',color:'#a33221,#e37c32',track:'adventureBgm',
+ {key:'fc',name:'Far Cry',icon:'🔥',color:'#a33221,#e37c32',track:null,
   top:[
    ['شخصيات Far Cry',['Vaas Montenegro','Jason Brody','Citra Talugmai','Pagan Min','Ajay Ghale','Joseph Seed','Faith Seed','Antón Castillo','Diego Castillo','Dani Rojas']],
    ['أجزاء Far Cry',['Far Cry','Far Cry 2','Far Cry 3','Far Cry 3 Blood Dragon','Far Cry 4','Far Cry Primal','Far Cry 5','Far Cry New Dawn','Far Cry 6','Far Cry Instincts']]
@@ -36,7 +36,7 @@ var NEW_SERIES=[
    ['من ناشر سلسلة Far Cry؟','Ubisoft','Capcom','Nintendo','Sony']
   ],
   rank:['أجزاء Far Cry حسب الإصدار',[['Far Cry',2004],['Far Cry Instincts',2005],['Far Cry 2',2008],['Far Cry 3',2012],['Blood Dragon',2013],['Far Cry 4',2014],['Far Cry Primal',2016],['Far Cry 5',2018],['New Dawn',2019],['Far Cry 6',2021]]]},
- {key:'fnaf',name:'FNaF',icon:'🐻',color:'#493276,#9a5fb4',track:'neighborBgm',
+ {key:'fnaf',name:'FNaF',icon:'🐻',color:'#493276,#9a5fb4',track:null,
   top:[
    ['الأنيماترونيكس في FNaF',['Freddy Fazbear','Bonnie','Chica','Foxy','Golden Freddy','Toy Freddy','Toy Bonnie','Toy Chica','Mangle','Puppet']],
    ['ألعاب FNaF',['Five Nights at Freddy’s','Five Nights at Freddy’s 2','Five Nights at Freddy’s 3','Five Nights at Freddy’s 4','Sister Location','Freddy Fazbear’s Pizzeria Simulator','Ultimate Custom Night','Help Wanted','Security Breach','Help Wanted 2']]
@@ -72,7 +72,7 @@ var NEW_SERIES=[
    ['ما الذي يميز ذكاء الجار في اللعبة الأولى؟','يتعلم من تصرفات اللاعب','يقود سيارة سباق','يبني مدينة','يلعب كرة القدم']
   ],
   rank:['إصدارات Hello Neighbor حسب الزمن',[['Alpha 1',201611],['Alpha 2',201612],['Alpha 3',201703],['Hello Neighbor',201712],['Hide and Seek',201812],['Secret Neighbor',201910],['Hello Neighbor 2',202212]],'date']},
- {key:'pp',name:'Poppy Playtime',icon:'🧸',color:'#235f9c,#cf4390',track:'playtimeBgm',
+ {key:'pp',name:'Poppy Playtime',icon:'🧸',color:'#235f9c,#cf4390',track:'adventureBgm',
   top:[
    ['شخصيات Poppy Playtime',['Huggy Wuggy','Kissy Missy','Poppy','Mommy Long Legs','Bunzo Bunny','PJ Pug-a-Pillar','CatNap','DogDay','The Prototype','Miss Delight']],
    ['Smiling Critters وشخصياتها',['DogDay','CatNap','Bobby BearHug','Bubba Bubbaphant','CraftyCorn','Hoppy Hopscotch','KickinChicken','PickyPiggy','Huggy Wuggy','Kissy Missy']]
